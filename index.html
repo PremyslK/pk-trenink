@@ -147,6 +147,9 @@ input[type=range]{width:100%}
 .fbody{flex:1;min-width:0;display:grid;gap:2px}
 .thumb{width:64px;height:64px;border-radius:10px;object-fit:cover;background:var(--field);flex:0 0 auto}
 .thumb.ph{display:grid;place-items:center;color:var(--muted);font-size:1.4rem}
+button.thumb{border:1px dashed var(--line);padding:0;cursor:pointer}
+button.item.pick[aria-pressed="true"]{border-color:var(--accent)}
+button.item.pick .small{display:block}
 .preview{width:100%;max-height:280px;object-fit:contain;border-radius:12px;background:var(--field)}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .seg .btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
